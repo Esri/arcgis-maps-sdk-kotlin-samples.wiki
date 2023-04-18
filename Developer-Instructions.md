@@ -1,4 +1,3 @@
-
 The **ArcGIS Maps SDK for Kotlin Samples** are [Gradle](https://www.gradle.org) based Android projects which can be directly cloned and imported into Android Studio.
 
 ## Fork the repo
@@ -16,7 +15,7 @@ Clone the **ArcGIS Maps SDK for Kotlin Samples** in Android Studio:
 4. Click the Clone button to start cloning the sources from the specified remote repository.
 
 ### Command line Git
-[Clone the ArcGIS Android SDK Samples](https://help.github.com/articles/fork-a-repo#step-2-clone-your-fork)
+[Clone the ArcGIS Maps SDK for Kotlin Samples](https://help.github.com/articles/fork-a-repo#step-2-clone-your-fork)
 
 Open your terminal, navigate to your working directory, use `git clone` to get a copy of the repo.
 
@@ -31,7 +30,7 @@ To sync changes you make in a fork with this repository, you must configure a re
 - Open a terminal or command prompt
 - List the current configured remote repository for your fork
 
-```console
+```
 $ git remote -v
 origin  https://github.com/YOUR_USERNAME/arcgis-maps-sdk-kotlin-samples.git (fetch)
 origin  https://github.com/YOUR_USERNAME/arcgis-maps-sdk-kotlin-samples.git (push)
@@ -39,14 +38,15 @@ origin  https://github.com/YOUR_USERNAME/arcgis-maps-sdk-kotlin-samples.git (pus
 
 - Specify a new remote upstream repository
 
-```console
+```
 $ git remote add upstream https://github.com/Esri/arcgis-maps-sdk-kotlin-samples.git
 ```
 
 - Verify the new upstream repository
 
-```console
+```
 $ git remote -v
+
 origin  https://github.com/YOUR_USERNAME/arcgis-maps-sdk-kotlin-samples.git (fetch)
 origin  https://github.com/YOUR_USERNAME/arcgis-maps-sdk-kotlin-samples.git (push)
 upstream https://github.com/Esri/arcgis-maps-sdk-kotlin-samples.git (fetch)
@@ -82,8 +82,8 @@ Once the project is cloned to disk you can import into Android Studio:
 * From the toolbar select **File > Import Project**, or **Import Non-Android Studio project** from the Welcome Quick Start.
 * Navigate to **arcgis-maps-sdk-kotlin-samples/** directory and click **OK**
 
-## ArcGIS Android dependency
-The latest ArcGIS Android SDK compile dependency is defined for all sample modules in the root project build.gradle.  This is the only place where you need to define the dependency to the ArcGIS Android SDK.
+## ArcGIS Maps SDK dependency
+The latest ArcGIS Maps SDK compile dependency is defined for all sample modules in the root project build.gradle.  This is the only place where you need to define the dependency to the ArcGIS Maps SDK for Kotlin.
 
 ```groovy
 subprojects {
