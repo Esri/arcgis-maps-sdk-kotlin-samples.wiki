@@ -3,5 +3,5 @@ Welcome to the ArcGIS Maps SDK Kotlin Samples wiki. Each sample is a fully funct
 
 ## Process
 * [Developer Instructions](https://github.com/Esri/arcgis-maps-sdk-kotlin-samples/wiki/Developer-Instructions)
-* [Branches explained](https://github.com/Esri/arcgis-runtime-samples-android/wiki/branchflow)
+* [Branches explained](https://github.com/Esri/arcgis-maps-sdk-kotlin-samples/wiki/Branchflow)
 * [Versions & Tags](https://github.com/Esri/arcgis-runtime-samples-android/wiki/release)
