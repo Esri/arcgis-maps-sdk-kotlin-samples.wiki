@@ -31,7 +31,7 @@ To sync changes you make in a fork with this repository, you must configure a re
 - Open a terminal or command prompt
 - List the current configured remote repository for your fork
 
-```
+```console
 $ git remote -v
 origin  https://github.com/YOUR_USERNAME/arcgis-maps-sdk-kotlin-samples.git (fetch)
 origin  https://github.com/YOUR_USERNAME/arcgis-maps-sdk-kotlin-samples.git (push)
@@ -39,15 +39,14 @@ origin  https://github.com/YOUR_USERNAME/arcgis-maps-sdk-kotlin-samples.git (pus
 
 - Specify a new remote upstream repository
 
-```
+```console
 $ git remote add upstream https://github.com/Esri/arcgis-maps-sdk-kotlin-samples.git
 ```
 
 - Verify the new upstream repository
 
-```
+```console
 $ git remote -v
-
 origin  https://github.com/YOUR_USERNAME/arcgis-maps-sdk-kotlin-samples.git (fetch)
 origin  https://github.com/YOUR_USERNAME/arcgis-maps-sdk-kotlin-samples.git (push)
 upstream https://github.com/Esri/arcgis-maps-sdk-kotlin-samples.git (fetch)
