@@ -1,4 +1,4 @@
-# Developer Instructions
+
 The **ArcGIS Android SDK Samples** are [Gradle](https://www.gradle.org) based Android projects which can be directly cloned and imported into Android Studio.
 
 ## Fork the repo
